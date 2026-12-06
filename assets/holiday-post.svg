@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+<rect width="800" height="1000" fill="#00543d"/>
+<circle cx="690" cy="125" r="190" fill="#cf0022"/>
+<circle cx="90" cy="870" r="170" fill="#dfe6cb"/>
+<g fill="none" stroke="#f4f3e6" stroke-width="5" opacity=".85"><path d="M70 130h130M135 65v130M90 85l90 90M180 85L90 175"/><path d="M630 760h95M678 712v95M645 727l67 67M712 727l-67 67"/></g>
+<text x="62" y="95" fill="#f4f3e6" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="5">YUJA  /  A LITTLE UPDATE</text>
+<text x="62" y="300" fill="#f4f3e6" font-family="Arial,sans-serif" font-size="88" font-weight="800" letter-spacing="-5">A LITTLE</text>
+<text x="62" y="390" fill="#dfe6cb" font-family="Arial,sans-serif" font-size="88" font-weight="800" letter-spacing="-5">HOLIDAY</text>
+<text x="62" y="480" fill="#f4f3e6" font-family="Arial,sans-serif" font-size="88" font-weight="800" letter-spacing="-5">PAUSE.</text>
+<text x="66" y="560" fill="#f4f3e6" font-family="Arial,sans-serif" font-size="23" font-weight="700" letter-spacing="3">HOLIDAY HOURS</text>
+<g font-family="Arial,sans-serif" fill="#f4f3e6" font-size="25">
+<text x="66" y="635">DEC 24–27</text><text x="735" y="635" text-anchor="end" font-weight="700">CLOSED</text>
+<text x="66" y="700">DEC 28–31</text><text x="735" y="700" text-anchor="end" font-weight="700">11 AM–8 PM</text>
+<text x="66" y="765">JAN 1</text><text x="735" y="765" text-anchor="end" font-weight="700">CLOSED</text>
+</g>
+<path d="M65 800H735" stroke="#f4f3e6" stroke-width="2" opacity=".65"/>
+<text x="66" y="865" fill="#f4f3e6" font-family="Arial,sans-serif" font-size="23" font-weight="700">REGULAR HOURS RESUME JAN 2</text>
+<text x="66" y="930" fill="#dfe6cb" font-family="Arial,sans-serif" font-size="18" letter-spacing="4">GOOD FOOD. GOOD PEOPLE.</text>
+<text x="735" y="930" fill="#f4f3e6" font-family="Arial,sans-serif" font-size="25" font-weight="800" text-anchor="end">YUJA®</text>
+</svg>
